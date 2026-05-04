@@ -1,36 +1,51 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+Campus Notification & Priority Management System 🚀
+A high-performance web application designed to manage and prioritize campus notifications using a weighted logic system. Built for the technical evaluation of the Frontend Development role.
 
-## Getting Started
+📋 Project Overview
+This project implements a sophisticated notification system that fetches data from a campus API, sorts them based on priority and recency, and displays them through a responsive Material UI (MUI) dashboard.
 
-First, run the development server:
+Key Features
+Smart Sorting Logic: Categorical weighting (Placement: 3, Result: 2, Event: 1) ensures critical updates stay at the top.
 
-```bash
+Temporal Ordering: Notifications within the same priority level are sorted by timestamp (newest first).
+
+Professional UI: A mobile-first, responsive dashboard built with Next.js and MUI.
+
+System Logging: Integrated custom logging for API health monitoring and error tracking.
+
+🛠️ Tech Stack
+Frontend: Next.js, React.js, Tailwind CSS
+
+UI Library: Material UI (MUI)
+
+API Client: Axios
+
+Language: JavaScript
+
+📂 Project Structure
+Plaintext
+.
+├── frontend/                # Next.js Application (MUI Dashboard)
+├── index.js                 # Stage 1: Core Priority Logic
+├── logger.js                # Custom Logging Middleware
+├── ss.png                   # Execution Evidence
+└── Notification_System_Design.md  # Technical Design Documentation
+⚙️ Installation & Setup
+Setup Frontend:
+
+Bash
+cd frontend
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Run Priority Logic:
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Bash
+node index.js
+👤 Author
+Rhythm Mishra
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+B.Tech Computer Science Engineering student
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
