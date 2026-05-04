@@ -1,0 +1,2 @@
+# Stage 1 Approach
+I used a priority-based sorting method where "Placement" has the highest weight, followed by "Result" and "Event". For notifications of the same type, I sorted them by recency using timestamps.
